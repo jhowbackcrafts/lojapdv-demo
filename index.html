@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Demonstração interativa do LojaPDV, sistema de gestão da Papelaria Los Brujitos.">
+<title>Los Brujitos · Demonstração LojaPDV</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="brand"><div class="brand-icon" aria-hidden="true">LB</div><div><strong>LOS BRUJITOS</strong><small>Papelaria gráfica & personalizados</small></div></div>
+  <a class="header-link" href="#demo">Experimentar o sistema</a>
+</header>
+<main>
+  <section class="intro">
+    <div class="intro-left"><p class="eyebrow">LojaPDV · Gestão comercial</p><h1>Um estoque.<br>Todos os canais.</h1><p class="lede">Sistema de uso próprio da Papelaria Los Brujitos para unir frente de caixa, almoxarifado e pedidos do Mercado Livre e da Shopee.</p><a href="#demo" class="primary link-button">Testar demonstração</a></div>
+    <div class="summary-panel"><span class="panel-kicker">ESTOQUE ÚNICO</span><h2>Da loja física aos pedidos online</h2><div class="channel"><span class="channel-icon shop">LB</span><div><b>Loja física</b><small>Venda no balcão</small></div><strong>PDV</strong></div><div class="channel"><span class="channel-icon ml">ML</span><div><b>Mercado Livre</b><small>Consulta e importação assistida</small></div><strong>API</strong></div><div class="channel"><span class="channel-icon sp">S</span><div><b>Shopee</b><small>Estoque compartilhado planejado</small></div><strong>API</strong></div><div class="summary-note">Todos os canais utilizam o mesmo cadastro local de produtos.</div></div>
+  </section>
+  <section id="demo" class="demo-section">
+    <div class="section-heading"><div><p class="eyebrow">Demonstração interativa</p><h2>Veja o sistema em funcionamento</h2></div><span class="demo-badge">Dados fictícios</span></div>
+    <p class="section-description">Simule uma venda ou um pedido online. As mudanças aparecem imediatamente no saldo disponível. Esta versão web demonstra fluxos do aplicativo Windows e não se conecta a contas reais.</p>
+    <div class="app">
+      <aside class="sidebar"><div class="app-brand"><span>LB</span><div><b>LojaPDV</b><small>Los Brujitos</small></div></div><nav aria-label="Módulos do sistema" id="tabs"><button data-tab="overview" class="active">Visão geral</button><button data-tab="pos">Frente de caixa</button><button data-tab="stock">Almoxarifado</button><button data-tab="orders">Pedidos online</button><button data-tab="integration">Integrações</button></nav><div class="app-footer">Piloto v0.3<br>Ambiente demonstrativo</div></aside>
+      <div class="workspace">
+        <div class="workspace-top"><div><h3 id="screen-title">Visão geral</h3><p id="screen-subtitle">Acompanhe suas operações de exemplo.</p></div><button class="secondary small" id="reset">Reiniciar demo</button></div>
+        <section id="screen" aria-live="polite"></section>
+        <div class="toast" id="toast" role="status" hidden></div>
+      </div>
+    </div>
+  </section>
+  <section class="info">
+    <div><p class="eyebrow">Projeto em desenvolvimento</p><h2>Sobre a integração</h2><p>O LojaPDV é um aplicativo desktop para Windows desenvolvido para o próprio estabelecimento. O módulo Mercado Livre utiliza autorização OAuth e APIs oficiais, com consulta de pedidos e revisão de SKUs antes da importação para o estoque local.</p></div>
+    <div class="info-card"><h3>Situação atual</h3><dl><div><dt>PDV e estoque local</dt><dd>Implementados</dd></div><div><dt>Consulta Mercado Livre</dt><dd>Aguardando autorização real</dd></div><div><dt>Sincronização automática</dt><dd>Em desenvolvimento</dd></div><div><dt>Shopee e emissão fiscal</dt><dd>Planejadas</dd></div></dl><p>Sem emissão fiscal nesta demonstração. Nenhuma ação modifica pedidos externos.</p></div>
+  </section>
+</main>
+<footer><div><strong>Papelaria Los Brujitos</strong><small>Demonstração institucional do sistema LojaPDV · Uso próprio</small></div><p>Ambiente de exemplo — nenhum dado comercial real.</p></footer>
+<script src="script.js"></script>
+</body>
+</html>
